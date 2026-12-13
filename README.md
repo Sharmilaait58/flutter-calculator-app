@@ -27,7 +27,7 @@ A simple, responsive, and user-friendly calculator application developed using F
 
 ## 🎬 Demo Video
  
-(https://raw.githubusercontent.com/Sharmilaait58/flutter-calculator-app/main/InShot_20260803_221817724.mp4)
+https://raw.githubusercontent.com/Sharmilaait58/flutter-calculator-app/main/InShot_20260803_221817724.mp4
 
 ## 🚀 How to Run
 
