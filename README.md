@@ -35,27 +35,27 @@ Follow these simple steps to run the project locally.
 
 *1. Clone the Repository*
 
-bash
+```bash
 git clone https://github.com/Sharmilaait58/flutter-calculator-app.git
-
+```
 
 *2. Navigate to the Project Directory*
 
-bash
+```bash
 cd flutter-calculator-app
-
+```
 
 *3. Install Dependencies*
 
-bash
+```bash
 flutter pub get
-
+```
 
 *4. Run the Application*
 
-bash
+```bash
 flutter run
-
+```
 
 ## 👩‍💻 Author
 
